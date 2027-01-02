@@ -1,5 +1,7 @@
 # gha-hardener
 
+[![CI](https://github.com/Arun-LLC/gha-hardener/actions/workflows/ci.yml/badge.svg)](https://github.com/Arun-LLC/gha-hardener/actions/workflows/ci.yml)
+
 Static security & reliability linter for **GitHub Actions** workflows (`.github/workflows/*.yml`).
 
 ## Checks Included
